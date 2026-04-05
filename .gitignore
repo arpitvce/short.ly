@@ -1,0 +1,7 @@
+__pycache__
+
+# Virtual Envirnments 
+
+temp/
+venvv/
+.env
